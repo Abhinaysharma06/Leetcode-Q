@@ -16,7 +16,7 @@ public int dynamic(int n,int[]dp){
      if(isPerfect(n))return 1;
      if(dp[n]!=-1)return dp[n];
      int min=Integer.MAX_VALUE;
-     for(int i=1;i*i<=n;i++){
+     for(int i=1;i<=Math.sqrt(n);i++){
         int count=dynamic(i*i,dp)+dynamic(n-i*i,dp);
         min=Math.min(min,count);
      }
